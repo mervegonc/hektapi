@@ -96,7 +96,7 @@ export default function Footer() {
                   <circle cx="12" cy="10" r="3"/>
                 </svg>
 <a
-  href="https://www.google.com/maps/search/?api=1&query=%C4%B0vedik+OSB%2C+1470.+Sk.+No%3A101%2C+06374+Yenimahalle%2FAnkara"
+  href="https://www.google.com/maps/search/?api=1&query=Hektapi+M%C3%BChendislik+%C4%B0vedik+OSB+1470.+Sk.+No%3A101+Yenimahalle+Ankara"
   target="_blank"
   rel="noopener noreferrer"
   className="text-zinc-500 hover:text-accent transition-colors"
