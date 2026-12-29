@@ -95,13 +95,13 @@ export default function Footer() {
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
                   <circle cx="12" cy="10" r="3"/>
                 </svg>
-                <a 
-  href="https://maps.google.com/?q=39.9938857,32.7380006" 
-  target="_blank" 
-  rel="noreferrer"
+<a
+  href="https://www.google.com/maps/search/?api=1&query=%C4%B0vedik+OSB%2C+1470.+Sk.+No%3A101%2C+06374+Yenimahalle%2FAnkara"
+  target="_blank"
+  rel="noopener noreferrer"
   className="text-zinc-500 hover:text-accent transition-colors"
 >
-  İvedik OSB Mah. 1470. Cad. No:101, Yenimahalle / ANKARA
+  İvedik OSB, 1470. Sk. No:101, 06374 Yenimahalle/Ankara
 </a>
               </li>
               <li>
